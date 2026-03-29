@@ -1,0 +1,27 @@
+# Python environments
+.venv/
+venv/
+
+# Data and generated artifacts
+data/
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets / sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
